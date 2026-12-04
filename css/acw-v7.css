@@ -1,0 +1,24 @@
+/* Interior-only editorial design system */
+body.acw.interior{--surface:#102b3c;--panel:#173e49;--ink:#c5e8e3;--heading:#e9ca91;--accent:#75e0ce;background:var(--surface);color:var(--ink);padding-top:0!important;margin:0!important}
+body.page-testimonials{--surface:#302536;--panel:#443449;--ink:#f0d9e6;--heading:#f4ce99;--accent:#f2b7b0}
+body.page-comic-relief{--surface:#30291f;--panel:#493c29;--ink:#f1dfbb;--heading:#ffcf77;--accent:#f7b95b}
+body.page-motivation{--surface:#18372f;--panel:#254a3d;--ink:#d3eddb;--heading:#f2d29b;--accent:#9de1b9}
+body.page-monthly-theme{--surface:#282c40;--panel:#393e55;--ink:#e3e1f1;--heading:#f2d49b;--accent:#b8d9e7}
+body.page-faith{--surface:#183b3b;--panel:#24504c;--ink:#d4eee4;--heading:#f0d39d;--accent:#9be1c7}
+.interior .top{position:sticky!important;top:0;z-index:1000;margin:0!important;width:100%;box-sizing:border-box;background:#102b3c!important}
+.interior .interior-main{padding:0!important;margin:0!important;background:var(--surface)!important}
+.interior .interior-main .interior-hero,.interior .interior-main .page-hero{position:relative!important;min-height:clamp(290px,34vw,490px);margin:0!important;padding:clamp(35px,7vw,100px)!important;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;background-image:linear-gradient(90deg,#081c29f5 0%,#081c29b0 38%,#081c2915 85%),var(--page-art)!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+.interior .interior-main .interior-hero h1,.interior .interior-main .page-hero h1{position:static!important;transform:none!important;opacity:1!important;color:#f0d39d!important;margin:10px 0!important;font-size:clamp(42px,6vw,82px)!important}
+.interior .interior-main .interior-hero p{color:#d1eee9!important}
+.interior .interior-main :is(.page-section,#comic-relief,#prayer-focus-section,.monthly-body,.content-section){background:var(--surface)!important;color:var(--ink)!important;padding:clamp(28px,5vw,72px) 0!important}
+.interior .interior-main :is(p,li,.lead,.text-white,.country-intro,.section-intro,.photo-caption){color:var(--ink)!important;opacity:1!important}
+.interior .interior-main :is(h1,h2,h3,h4,h5,.section-label,.story-title,.comic-title,.card-title){color:var(--heading)!important;opacity:1!important}
+.interior .interior-main :is(.story-card,.comic-card,.motivation-card,.content-card,.verse-card,.video-card,.country-section,.prayer-points,.attribute-item){background:var(--panel)!important;color:var(--ink)!important;border:1px solid #ffffff25;box-shadow:0 12px 32px #0003;transition:transform .25s,box-shadow .25s}
+.interior .interior-main :is(.story-card,.comic-card,.motivation-card,.video-card):hover{transform:translateY(-4px);box-shadow:0 18px 35px #0005}
+.interior .interior-main .country-intro{background:var(--panel)!important;padding:24px!important;font-size:1.08rem;line-height:1.75}.country-flag img{object-fit:contain;border-radius:3px}
+.interior .interior-main .verse-card blockquote{color:var(--heading)!important;font-size:clamp(20px,2.2vw,32px);line-height:1.6}.interior .interior-main .verse-card .section-label{color:var(--accent)!important;font-size:1rem}
+.interior .interior-main .faith-video video{max-height:65vh;width:auto;max-width:100%;object-fit:contain}.interior .interior-main .faith-video{background:#0c2429;padding:20px;border-radius:18px;max-width:850px;margin:auto}
+.interior .interior-main .motivation-card img{object-fit:contain!important;background:#122820}.interior .interior-main :is(.watch-video,.btn,.button){border-radius:7px;padding:10px 18px}.interior .interior-main .portfolio-link:focus-visible{outline:3px solid var(--accent)}
+.about-feature{width:min(1200px,92%);margin:auto;display:grid;grid-template-columns: .85fr 1.15fr;gap:clamp(24px,5vw,70px);align-items:center}.about-feature>img{width:100%;height:100%;max-height:620px;object-fit:cover;border-radius:14px}.about-feature h2{font:clamp(32px,4vw,54px) Georgia,serif}.about-feature p{font-size:1.1rem;line-height:1.8}.about-actions{display:flex;gap:12px;flex-wrap:wrap}.interior .footer .btn-social{display:inline-flex!important;align-items:center;justify-content:center;padding:0!important}.interior .footer .btn-social svg{display:block;flex:none}.interior .copyright{text-align:center!important;width:100%;margin:0!important}.interior .footer{margin:0!important}.interior .footer .lead{color:#b9e6df!important}
+@media(max-width:800px){.about-feature{grid-template-columns:1fr}.about-feature>img{max-height:300px}.interior .interior-main .interior-hero,.interior .interior-main .page-hero{padding:35px 24px!important;background-position:65% center!important}}
+@media(prefers-reduced-motion:reduce){.interior *{transition:none!important}}

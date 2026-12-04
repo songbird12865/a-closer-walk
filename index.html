@@ -1,322 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <!-- Melissa Joyce, Strayer University, CIS373, 01/14/2026 -->
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>A Closer Walk</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.5.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-        <link href="css/cis373.css" rel="stylesheet" />
-        <style>
-            /* Lock navbar to fixed height — prevent shrink on scroll */
-            #mainNav {
-                padding-top: 0.75rem !important;
-                padding-bottom: 0.75rem !important;
-            }
 
-            /* Full-height masthead layout */
-            .masthead {
-                min-height: 100vh;
-                padding-top: 90px; /* offset for fixed navbar — increased to prevent cutoff */
-                display: flex;
-                flex-direction: column;
-            }
-            .masthead-inner {
-                display: flex;
-                align-items: stretch;
-                flex: 1;
-            }
-
-            /* Psalm sidebar */
-            .psalm-col {
-                width: 220px;
-                flex-shrink: 0;
-                padding: 24px 16px 32px 16px;
-                display: flex;
-                flex-direction: column;
-            }
-            .psalm-col p {
-                font-style: italic;
-                font-size: 0.82rem;
-                color: #0f3a2a;
-                line-height: 1.85;
-                margin: 0;
-                text-align: right;
-            }
-            .psalm-label {
-                font-size: 0.65rem;
-                font-weight: 700;
-                color: #0a2a1e;
-                letter-spacing: 1.5px;
-                text-transform: uppercase;
-                margin-bottom: 8px;
-                text-align: center;
-            }
-            .psalm-credit {
-                font-size: 0.65rem;
-                color: #0a2a1e;
-                letter-spacing: 1px;
-                text-align: center;
-                margin-top: 10px;
-                font-style: italic;
-            }
-
-            /* Right margin mirrors left */
-            .right-margin {
-                width: 220px;
-                flex-shrink: 0;
-            }
-
-            /* Main content column */
-            .main-content-col {
-                flex: 1;
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: space-evenly;
-                padding: 32px 40px;
-                text-align: center;
-            }
-
-            /* Gold color for heading, quote, ref, divider */
-            .gold-text {
-                color: #996515 !important;
-            }
-            .divider-custom-line {
-                border-color: #996515 !important;
-                background-color: #996515 !important;
-            }
-            .divider-custom-icon {
-                color: #996515 !important;
-            }
-
-            /* Scale up masthead image */
-            .masthead-avatar {
-                max-width: 480px;
-                width: 100%;
-                border-radius: 6px;
-                margin-bottom: 1.5rem !important;
-            }
-
-            /* Responsive: stack psalm below main content on mobile */
-            @media (max-width: 767px) {
-                .masthead-inner {
-                    flex-direction: column;
-                }
-                .psalm-col {
-                    width: 100%;
-                    padding: 24px 20px 32px;
-                    border-top: 1px solid rgba(255,255,255,0.2);
-                    order: 2;
-                    text-align: center;
-                }
-                .psalm-col p {
-                    text-align: center;
-                }
-                .right-margin {
-                    display: none;
-                }
-                .masthead-avatar {
-                    max-width: 100%;
-                }
-                .main-content-col {
-                    order: 1;
-                    padding: 24px 20px;
-                }
-            }
-
-            /* Daily Bible Verse section */
-            #daily-verse {
-                background-color: #fff8e1;
-                background-image: radial-gradient(circle at 1px 1px, rgba(210, 160, 30, 0.15) 1px, transparent 0);
-                background-size: 28px 28px;
-                padding: 60px 0;
-                text-align: center;
-            }
-            .daily-verse-label {
-                font-size: 0.75rem;
-                font-weight: 700;
-                color: #b8860b;
-                letter-spacing: 2px;
-                text-transform: uppercase;
-                margin-bottom: 14px;
-            }
-            .daily-verse-text {
-                font-family: 'Lato', sans-serif;
-                font-size: 1.65rem;
-                font-weight: 400;
-                font-style: italic;
-                color: #7a5c00;
-                max-width: 700px;
-                margin: 0 auto 12px;
-                line-height: 1.6;
-            }
-            .daily-verse-ref {
-                font-family: 'Lato', sans-serif;
-                font-size: 1rem;
-                font-style: italic;
-                color: #555;
-                letter-spacing: 1px;
-            }
-        </style>
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
-            <div class="container">
-                <a class="navbar-brand d-flex align-items-center" href="index.html">
-                <img src="assets/img/acloserwalk-logo.jpg" alt="A Closer Walk Logo" style="height: 40px; width: 40px; object-fit: cover; border-radius: 50%; margin-right: 10px;">
-                A Closer Walk
-                </a>
-                <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                    Menu
-                    <i class="fas fa-bars"></i>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav ms-auto">
-                        
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="portfolio.html">Portfolio</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="faith.html">Faith</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="testimonials.html">Testimonials</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="comic-relief.html">Comic Relief</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="motivation.html">Motivation</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="prayer-focus.html">Prayer Focus</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="monthly-theme.html">Monthly Theme</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="apps.html">Apps &amp; Games</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="about.html">About</a></li>
-                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-
-        <!-- Masthead-->
-        <header class="masthead bg-primary text-white">
-            <div class="masthead-inner">
-
-                <!-- Left: Psalm 23 NIV -->
-                <div class="psalm-col">
-                    <div class="psalm-label">Psalm 23 NIV</div>
-                    <p>
-                        The Lord is my shepherd,<br>
-                        I lack nothing.<br><br>
-                        He makes me lie down<br>
-                        in green pastures,<br>
-                        he leads me beside<br>
-                        quiet waters,<br>
-                        he refreshes my soul.<br><br>
-                        He guides me along<br>
-                        the right paths<br>
-                        for his name's sake.<br><br>
-                        Even though I walk<br>
-                        through the darkest valley,<br>
-                        I will fear no evil,<br>
-                        for you are with me;<br>
-                        your rod and your staff,<br>
-                        they comfort me.<br><br>
-                        You prepare a table<br>
-                        before me in the presence<br>
-                        of my enemies.<br>
-                        You anoint my head with oil;<br>
-                        my cup overflows.<br><br>
-                        Surely your goodness and love<br>
-                        will follow me<br>
-                        all the days of my life,<br>
-                        and I will dwell<br>
-                        in the house of the Lord<br>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>A Closer Walk Ministries</title><meta content="Draw near to God through Scripture, prayer and encouragement." name="description"/><link href="assets/favicon.ico" rel="icon"/><link href="css/styles.css" rel="stylesheet"/><link href="css/acw-modern.css" rel="stylesheet"/><script defer="" src="js/acw-modern.js"></script><script defer="" src="https://use.fontawesome.com/releases/v6.5.0/js/all.js"></script><link rel="stylesheet" href="css/acw-interior.css"/></head><body class="acw"><a class="skip" href="#main">Skip to content</a><nav class="top"><a aria-current="page" class="brand" href="index.html"><img alt="" src="assets/img/acloserwalk-logo.jpg"/><span>A CLOSER WALK<small>MINISTRIES</small></span></a><button aria-controls="navlinks" aria-expanded="false" class="menu">Menu ☰</button><div id="navlinks"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><details><summary>Explore</summary><div class="dropdown"><a href="faith.html">Faith</a><a href="testimonials.html">Testimonials</a><a href="comic-relief.html">Comic Relief</a><a href="motivation.html">Motivation</a><a href="prayer-focus.html">Prayer Focus</a><a href="monthly-theme.html">Monthly Theme</a></div></details><a href="apps.html">Apps &amp; Games</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></nav><main id="main"><header class="hero"><div class="hero-inner"><span class="eyebrow">FAITH · HOPE · PURPOSE</span><h1>Is God Real?</h1><blockquote>“Draw near to God and He will draw near to you.”<cite>James 4:8 NIV</cite></blockquote><p>The Holy Spirit of God challenges you today to “ask” your questions, “spill” your feelings, and “test” His power to transform your life.</p><p class="signature">Give Him a chance — I promise that you will not regret it. <em>~ Mel</em></p><a class="cta" href="#explore">Begin your journey <span>↓</span></a></div></header><section class="verse" id="daily-verse"><span class="eyebrow">✦ VERSE OF THE WEEK ✦</span><p class="daily-verse-text">"My help comes from the LORD, who made heaven and earth! He will not let you stumble; 
+                    the one who watches over you will not slumber.
+                    The LORD himself watches over you! The LORD stands beside you as your protective shade."</p><p class="daily-verse-ref">~ Psalms 121:2-3, 5 NLT</p></section><section class="section" id="explore"><div class="section-head"><span class="eyebrow">GROW IN FAITH</span><h2>Explore the Ministry</h2><p>Encouragement for every step of your walk with God.</p></div><div class="tiles"><a class="tile" href="faith.html"><img alt="" loading="lazy" src="assets/img/modern/faith.webp"/><div><h3>Faith</h3><p>Grow in your relationship with God.</p><span>Explore →</span></div></a><a class="tile" href="prayer-focus.html"><img alt="" loading="lazy" src="assets/img/modern/prayer.webp"/><div><h3>Prayer Focus</h3><p>Make room for prayer.</p><span>Explore →</span></div></a><a class="tile" href="testimonials.html"><img alt="" loading="lazy" src="assets/img/modern/testimonials.webp"/><div><h3>Testimonials</h3><p>Discover stories of faith.</p><span>Explore →</span></div></a><a class="tile" href="motivation.html"><img alt="" loading="lazy" src="assets/img/modern/motivation.webp"/><div><h3>Motivation</h3><p>Find encouragement for your journey.</p><span>Explore →</span></div></a><a class="tile" href="comic-relief.html"><img alt="" loading="lazy" src="assets/img/modern/comic.webp"/><div><h3>Comic Relief</h3><p>Take a moment to smile.</p><span>Explore →</span></div></a><a class="tile" href="monthly-theme.html"><img alt="" loading="lazy" src="assets/img/modern/monthly.webp"/><div><h3>Monthly Theme</h3><p>Reflect on this month’s message.</p><span>Explore →</span></div></a></div></section><section class="psalm section"><div class="psalm-art"></div><div class="psalm-content"><span class="eyebrow">A MOMENT OF PEACE</span><h2>The Lord is my Shepherd.</h2><p>Take a moment to reflect on Psalm 23.</p><details><summary>Read Psalm 23 · NIV</summary><div class="psalm-col">
+<div class="psalm-label">Psalm 23 NIV</div>
+<p class="psalm-stanza">
+                        The Lord is my shepherd,<br/>
+                        I lack nothing.</p><p class="psalm-stanza">
+                        He makes me lie down<br/>
+                        in green pastures,<br/>
+                        he leads me beside<br/>
+                        quiet waters,<br/>
+                        he refreshes my soul.</p><p class="psalm-stanza">
+                        He guides me along<br/>
+                        the right paths<br/>
+                        for his name's sake.</p><p class="psalm-stanza">
+                        Even though I walk<br/>
+                        through the darkest valley,<br/>
+                        I will fear no evil,<br/>
+                        for you are with me;<br/>
+                        your rod and your staff,<br/>
+                        they comfort me.</p><p class="psalm-stanza">
+                        You prepare a table<br/>
+                        before me in the presence<br/>
+                        of my enemies.<br/>
+                        You anoint my head with oil;<br/>
+                        my cup overflows.</p><p class="psalm-stanza">
+                        Surely your goodness and love<br/>
+                        will follow me<br/>
+                        all the days of my life,<br/>
+                        and I will dwell<br/>
+                        in the house of the Lord<br/>
                         forever.
                     </p>
-                    <div class="psalm-credit">— A Psalm of David</div>
-                </div>
-
-                <!-- Center: main content -->
-                <div class="main-content-col">
-                    <h1 class="masthead-heading text-uppercase mb-0 gold-text">Is God Real?</h1>
-
-                    <img class="masthead-avatar" src="assets/img/CLOSER WALK PIC 1.jpg" alt="Two people praying before a cross at sunset" />
-
-                    <div>
-                        <p class="font-weight-light mb-0 gold-text" style="font-style: italic; font-size: 1.2rem;">"Draw near to God and He will draw near to you."</p>
-                        <p class="font-weight-light mb-0 gold-text" style="font-size: 1rem; letter-spacing: 2px;">— James 4:8 NIV</p>
-                    </div>
-
-                    <!-- Icon Divider -->
-                    <div class="divider-custom divider-light" style="width: 100%; max-width: 460px;">
-                        <div class="divider-custom-line" style="background-color: #996515;"></div>
-                        <div class="divider-custom-icon" style="color: #996515;"><i class="fas fa-star"></i></div>
-                        <div class="divider-custom-line" style="background-color: #996515;"></div>
-                    </div>
-
-                    <div>
-                        <p class="masthead-subheading font-weight-light mb-0" style="color: #1a5c3a; font-weight: bold;">The Holy Spirit of God challenges you today to "ask" your questions, "spill" your feelings, and "test" His power to transform your life.</p>
-                        <p style="color: #1a5c3a; font-weight: bold; margin-top: 0.5rem;">Give Him a chance - I promise that you will not regret it. ~ <span style="font-family: 'Dancing Script', cursive; font-size: 1.5em; font-weight: 700;">Mel</span></p>
-                    </div>
-                </div>
-
-                <!-- Right: mirror margin -->
-                <div class="right-margin"></div>
-
-            </div>
-        </header>
-
-        <!-- Daily Bible Verse -->
-        <section id="daily-verse">
-            <div class="container">
-                <div class="daily-verse-label">✦ Verse of the Week ✦</div>
-                <p class="daily-verse-text">"My help comes from the LORD, who made heaven and earth! He will not let you stumble; 
-                    the one who watches over you will not slumber.
-                    The LORD himself watches over you! The LORD stands beside you as your protective shade."</p>
-                <p class="daily-verse-ref">~ Psalms 121:2-3, 5 NLT</p>
-            </div>
-        </section>
-
-        <!-- Footer-->
-        <footer class="footer text-center">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-4 mb-5 mb-lg-0">
-                        <h4 class="text-uppercase mb-4">Location</h4>
-                        <p class="lead mb-0">
-                            911 Ormsby LN
-                            <br />
-                            Louisville, KY 40242
-                        </p>
-                    </div>
-                    <div class="col-lg-4 mb-5 mb-lg-0">
-                        <h4 class="text-uppercase mb-4">Around the Web</h4>
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.facebook.com/acloserwalk.org"><i class="fab fa-fw fa-facebook-f"></i></a>
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.x.com/acloserwalk_org"><i class="fab fa-fw fa-x-twitter"></i></a>
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.instagram.com/acloserwalk_org"><i class="fab fa-fw fa-instagram"></i></a>
-                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.tiktok.com/@acloserwalk.org"><i class="fab fa-fw fa-tiktok"></i></a>
-                    </div>
-                    <div class="col-lg-4">
-                        <h4 class="text-uppercase mb-4">About A Closer Walk</h4>
-                        <p class="lead mb-0">
+<div class="psalm-credit">— A Psalm of David</div>
+</div></details></div></section><section class="section apps"><div class="section-head"><span class="eyebrow">EXPLORE OUR APPS</span><h2>Faith at Your Fingertips</h2><p>Carry your faith with you wherever life takes you.</p></div><div class="app-grid"><a href="apps.html"><img alt="" src="assets/img/modern/faith-trails-display.webp"/><span>Faith-Trails</span></a><a href="apps.html"><img alt="" src="assets/img/modern/bible-crossword-display.webp"/><span>Bible Crossword</span></a><a href="apps.html"><img alt="" src="assets/img/modern/what-does-the-bible-say-display.webp"/><span>What Does the Bible Say?</span></a><a href="apps.html"><img alt="" src="assets/img/modern/365-days-with-god-display.webp"/><span>365 Days With God</span></a></div><a class="cta" href="apps.html">Explore apps &amp; games →</a></section></main><footer class="footer text-center">
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-lg-4 mb-5 mb-lg-0">
+<a aria-label="Facebook" class="btn btn-outline-light btn-social mx-1" href="https://www.facebook.com/acloserwalk.org"><i class="fab fa-fw fa-facebook-f"></i></a>
+<a aria-label="X" class="btn btn-outline-light btn-social mx-1" href="https://www.x.com/acloserwalk_org"><i class="fab fa-fw fa-x-twitter"></i></a>
+<a aria-label="Instagram" class="btn btn-outline-light btn-social mx-1" href="https://www.instagram.com/acloserwalk_org"><i class="fab fa-fw fa-instagram"></i></a>
+<a aria-label="TikTok" class="btn btn-outline-light btn-social mx-1" href="https://www.tiktok.com/@acloserwalk.org"><i class="fab fa-fw fa-tiktok"></i></a>
+</div>
+<div class="col-lg-4">
+<p class="lead mb-0">
                             A Closer Walk is a free, faith-based website intended to strengthen your faith in the Lord Jesus Christ, Inspired by
                             <a href="https://www.bible.com">God's Word, the Bible</a>.
                         </p>
-                    </div>
-                </div>
-            </div>
-        </footer>
-        <!-- Copyright Section-->
-        <div class="copyright py-4 text-center text-white">
-            <div class="container"><small>Copyright &copy; Melissa Joyce March 2026</small></div>
-        </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/scripts.js"></script>
-        <script src="js/cis373.js"></script>
-    </body>
-</html>
+</div>
+</div>
+</div>
+</footer><div class="copyright py-4 text-center">Copyright © A Closer Walk Ministries</div></body></html>
