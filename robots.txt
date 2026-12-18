@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Saved third-party web pages are not ministry content.
+Disallow: /assets/Video/*.htm$
+
+Sitemap: https://acloserwalk.org/sitemap.xml

@@ -1,0 +1,99 @@
+A CLOSER WALK MINISTRIES — SEO UPDATE
+December 18, 2026
+
+INSTALLATION
+This is a merge-in update, not a complete website replacement.
+1. Save/commit your current working website first.
+2. Extract this ZIP and copy its CONTENTS into the root of the existing
+   A Closer Walk GitHub Pages repository (the folder containing index.html
+   and CNAME).
+3. Merge the existing folders rather than deleting or replacing entire
+   directories. Allow the matching HTML files to overwrite their old
+   versions. The new SEO pictures and app logo files go under assets/img/.
+4. Keep the original CSS, JavaScript, CNAME, video files, and existing
+   assets. They are intentionally not duplicated in this ZIP.
+5. Preview the site locally, including the 3 added App Store buttons
+   (Faith-Trails, Bible Crossword and What Does the Bible Say?), the Apps
+   & Games page, and the Lamentations video on A Personal God.
+6. Commit and push all the update files to your existing GitHub Pages
+   repo and allow GitHub Pages to deploy as usual.
+
+CHECK AFTER DEPLOYMENT
+- https://acloserwalk.org/
+- https://acloserwalk.org/sitemap.xml
+- https://acloserwalk.org/robots.txt
+- https://acloserwalk.org/apps.html
+- https://acloserwalk.org/a-personal-god.html
+- https://acloserwalk.org/faith-trails/
+- https://acloserwalk.org/bible-crossword/
+- https://acloserwalk.org/what-does-the-bible-say/
+- https://acloserwalk.org/365dayswithgod/
+- https://acloserwalk.org/support/
+
+GOOGLE SEARCH CONSOLE (FREE)
+Use https://search.google.com/search-console/ and add the domain property
+acloserwalk.org if it has not already been verified. Follow Google's
+ownership verification instructions using the existing DNS provider; do
+not change your current domain forwarding or hosting DNS records.
+After the site update is live, submit:
+    https://acloserwalk.org/sitemap.xml
+Inspect https://acloserwalk.org/ and request indexing once if appropriate.
+Google may take time to process changes; monitoring is separate from
+ranking or indexing guarantees.
+
+BING WEBMASTER TOOLS (FREE)
+Open https://www.bing.com/webmasters/ and use the existing Google
+Search Console import process to add the verified ministry domain.
+Check that the ministry sitemap appears. Submit it only if absent.
+
+WHAT WAS UPDATED
+- 34 HTML pages: 17 ministry/public pages, four app sites with their
+  privacy and support pages, the shared app support page, three exact
+  duplicate privacy alias pages, and one distinct older privacy page.
+- 30 unique canonical URLs in the XML sitemap; the three identical
+  privacy aliases retain their original URLs and point to the matching
+  /privacy/ page via canonical tags. The distinct older Bible Crossword
+  privacy policy remains publicly accessible but is marked noindex to
+  keep the older policy out of normal search results. No policy wording
+  was changed.
+- Unique page titles, descriptions, absolute canonical URLs, Open Graph
+  and Twitter/X metadata, and 21 matching 1200 × 630 JPEG sharing images.
+- Schema.org Organization, WebSite, applicable WebPage/BreadcrumbList
+  entities, and four MobileApplication entities with real App Store
+  links and the prices displayed on the supplied app marketing pages.
+  No review stars, ratings or guaranteed rich-result claims were added.
+- robots.txt allows site crawling and references the canonical sitemap.
+  Two separately saved Facebook/Instagram HTM files in assets/Video
+  are not ministry pages; they are excluded from the sitemap and the
+  crawler rules disallow crawling saved .htm files in that folder.
+- App Store download buttons use the existing button styles on three
+  app marketing pages; their existing exploration links are retained.
+- Apps & Games: four large base64 logo images now load from separate
+  lossless WebP files under assets/img/app-logos/. The decoded pixels
+  are identical to the originals, and the HTML shrank from ~11.35 MB
+  to ~17 KB. Image requests still have their own file sizes.
+- Fixed a video path in A Personal God to use the actual supplied
+  assets/Video/personal-god-verse.mp4 file; the inline video poster
+  and approved Jeremiah text are unchanged.
+- Fixed the malformed YouTube URL on Motivation and all eight shared
+  app-support privacy links that pointed to an obsolete repo prefix.
+- No visual redesign, CSS changes, Scripture rewriting, changed pricing,
+  or added paid services.
+
+VALIDATION
+All 34 HTML files passed the SEO metadata and JSON-LD checks. All 30
+sitemap URLs matched their canonical entries; all local HTML asset and
+link references resolved in the merged source. All 21 social images have
+the intended JPG format and dimensions; the four app-logo images were
+pixel-compared with their original embedded originals. 58 local HTTP
+requests returned success, including sitemap pages, media and SEO files.
+HTML bodies were compared and all original content is unchanged except
+the precise link fixes, app download buttons and image source changes
+listed above. The local Chromium executable was unavailable, so a
+full browser/mobile visual and video playback test was not completed.
+Please visually check the app buttons and the verse video locally and
+verify your live website after deployment. No live website was modified
+or submitted to any search engine by this update.
+
+Additional cost: $0.00. This package improves the site's SEO foundations;
+it does not guarantee position in search or downloads.
