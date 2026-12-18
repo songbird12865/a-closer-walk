@@ -1,0 +1,77 @@
+A CLOSER WALK MINISTRIES
+Illustrated interior pages — deployment instructions
+December 17, 2026
+
+1. Make a backup or commit your existing website before applying this update.
+2. Extract this ZIP. Copy the five .html files into the root of the existing
+   website (where index.html is). Replace the matching five pages:
+      gods-love.html
+      soul-food.html
+      family.html
+      a-personal-god.html
+      youth.html
+3. Merge the included css folder into your existing css folder. This adds
+   css/acw-illustrated-pages.css and does not replace any existing stylesheet.
+4. Merge the included assets folder into your existing assets folder.
+   All 15 new images are under assets/img/illustrated/. Do NOT delete or replace
+   your existing assets folders or images.
+5. Open the pages in a local browser or a GitHub Pages staging/preview
+   deployment. Inspect desktop and mobile before pushing to production.
+   Existing site-wide CSS, JavaScript, hero images, logo and the Youth featured
+   video image remain references to the files already in your website.
+6. Commit and push the changed files to your GitHub Pages repository.
+
+OPTIONAL: ABOUT GOD CARD REFRESH
+The About God page is NOT replaced. To try the compatible card-only styling
+on that existing page, add the following line immediately before </head>
+on your current about-god.html:
+<link href="css/acw-illustrated-pages.css" rel="stylesheet"/>
+It targets the existing .attribute-grid and .attribute-item classes plus the
+Continue exploring links on that page, not the approved illustrated rows.
+Verify it against your current source (the saved About God HTML we found
+predates the approved screenshot).
+
+WHAT CHANGED
+- Each of the five supplied pages has three side-by-side editorial sections.
+- At narrow widths, the corresponding picture stacks beneath its text.
+- Four teaching cards on each page now use a consistent ivory, gold and teal
+  style with icon medallions, responsive grids, and readable typography.
+- Related-page links are picture-led cards, with all original destinations.
+- Main wording, scripture quotes, navigation, footer, featured youth video
+  and existing links were retained. One malformed Bible URL in
+  a-personal-god.html was repaired (https:www -> https://www).
+- Images are original AI-generated photo-style illustrations made for this
+  project, optimized to 1240 x 720 WebP. They are packaged locally;
+  no external image-hosting dependency was added.
+- Existing site-wide styles and resources were not part of the provided
+  upload, and a full browser render could not run in the execution workspace.
+  HTML structure, original text, link destinations, image file paths,
+  and image dimensions were checked; please verify the appearance locally
+  with your actual site styles prior to publishing.
+
+IMAGE SUBJECTS
+God's Love:
+  love-still.webp — a woman in a garden looking toward the sunrise
+  love-deep.webp — a cross overlooking a vast sunlit valley
+  love-personal.webp — a woman with her hand on her heart by a window
+Soul Food:
+  soul-longing.webp — a person looking across a quiet lake
+  soul-word.webp — an open Bible, tea, and warm morning light
+  soul-prayer.webp — quiet prayer in a flowering garden
+Family:
+  family-real.webp — an authentic multigenerational family conversation
+  family-mending.webp — hands mending a colorful patchwork quilt
+  family-church.webp — a multigenerational church gathering over a meal
+A Personal God:
+  personal-far.webp — a man seeking light on a woodland path
+  personal-silent.webp — quiet stillness by a misty lake
+  personal-pain.webp — one person offering comfort to another
+Youth:
+  youth-loved.webp — joyful children in a golden sunlit meadow
+  youth-lead.webp — a young person leading a youth-group conversation
+  youth-protect.webp — a teenager talking with a supportive adult mentor
+
+Photo direction: realistic, warm, reverent editorial photography, with
+natural golden light, deep greens, cream tones, and hopeful compositions.
+No lettering or watermarks. Generated with the built-in image-generation
+tool for use as original site artwork.
