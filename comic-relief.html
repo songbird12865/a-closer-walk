@@ -90,7 +90,55 @@
         </style>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
 <style>.acw-video-fallback{display:block;text-align:center;margin:8px auto 4px;font-size:.9rem;font-weight:700;color:#174f58;text-decoration:underline}.acw-video-fallback:focus-visible{outline:2px solid currentColor;outline-offset:3px}</style>
-<link href="css/acw-modern.css" rel="stylesheet"/><link href="css/acw-interior.css" rel="stylesheet"/><link href="css/acw-v7.css" rel="stylesheet"/><script defer="True" src="js/acw-modern.js"></script><link href="css/acw-v8.css" rel="stylesheet"/><style>body.acw.interior .editorial-wave{border:0!important;outline:0!important;bottom:-2px!important;display:block!important} body.acw.interior .interior-main .editorial-hero{border:0!important}body.page-comic-relief{--paper:#f8e8cc!important;--paper-card:#fff9eb!important} body.page-comic-relief .interior-main #comic-relief{background-color:#f8e8cc!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='150' viewBox='0 0 180 150'%3E%3Cg fill='none' stroke='%23906b37' stroke-width='2' opacity='.12'%3E%3Cpath d='M18 25h42q8 0 8 8v18q0 8-8 8H43l-12 12V59H18q-8 0-8-8V33q0-8 8-8Z M120 88l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1Z'/%3E%3Ccircle cx='150' cy='30' r='5'/%3E%3Cpath d='M45 110l8 8m0-8-8 8'/%3E%3C/g%3E%3C/svg%3E")!important} body.page-comic-relief .interior-main .scripture-banner{font:italic 400 clamp(23px,3vw,36px)/1.4 Georgia,serif!important;color:#ffe1a5!important;padding:28px 20px!important;text-align:center!important;margin:0!important}</style></head>
+<link href="css/acw-modern.css" rel="stylesheet"/><link href="css/acw-interior.css" rel="stylesheet"/><link href="css/acw-v7.css" rel="stylesheet"/><script defer="True" src="js/acw-modern.js"></script><link href="css/acw-v8.css" rel="stylesheet"/><style>body.acw.interior .editorial-wave{border:0!important;outline:0!important;bottom:-2px!important;display:block!important} body.acw.interior .interior-main .editorial-hero{border:0!important}body.page-comic-relief{--paper:#f8e8cc!important;--paper-card:#fff9eb!important} body.page-comic-relief .interior-main #comic-relief{background-color:#f8e8cc!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='150' viewBox='0 0 180 150'%3E%3Cg fill='none' stroke='%23906b37' stroke-width='2' opacity='.12'%3E%3Cpath d='M18 25h42q8 0 8 8v18q0 8-8 8H43l-12 12V59H18q-8 0-8-8V33q0-8 8-8Z M120 88l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1Z'/%3E%3Ccircle cx='150' cy='30' r='5'/%3E%3Cpath d='M45 110l8 8m0-8-8 8'/%3E%3C/g%3E%3C/svg%3E")!important} body.page-comic-relief .interior-main .scripture-banner{font:italic 400 clamp(23px,3vw,36px)/1.4 Georgia,serif!important;color:#ffe1a5!important;padding:28px 20px!important;text-align:center!important;margin:0!important}</style>
+<style id="acw-comic-video-sizing">
+/* Set one compact, responsive 16:9 frame for every embedded video.
+   This replaces the old padding-based size calculation, including on the
+   Abraham card which previously had its own minimum-height. */
+body#page-top.page-comic-relief #main #comic-relief .comic-card .video-wrapper {
+  box-sizing: border-box !important;
+  display: block !important;
+  position: relative !important;
+  width: 100% !important;
+  max-width: 600px !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 16 / 9 !important;
+  padding: 0 !important;
+  margin: 14px auto 0 !important;
+  overflow: hidden !important;
+  border-radius: 10px !important;
+  background: #1a1a1a !important;
+}
+body#page-top.page-comic-relief #main #comic-relief .comic-card .video-wrapper :is(iframe,video) {
+  box-sizing: border-box !important;
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+body#page-top.page-comic-relief #main #comic-relief .comic-card .video-wrapper video {
+  object-fit: contain !important;
+}
+/* Keep the fallback link aligned with the compact player. */
+body#page-top.page-comic-relief #main #comic-relief .comic-card .acw-video-fallback {
+  max-width: 600px !important;
+  margin: 8px auto 4px !important;
+  text-align: center !important;
+}
+</style>
+</head>
 <body class="acw interior page-comic-relief" id="page-top"><a class="skip" href="#main">Skip to content</a><nav class="top"><a class="brand" href="index.html"><img alt="" src="assets/img/acloserwalk-logo.jpg"/><span>A CLOSER WALK<small>MINISTRIES</small></span></a><button aria-controls="navlinks" aria-expanded="false" class="menu">Menu ☰</button><div id="navlinks"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><details><summary>Explore</summary><div class="dropdown"><a href="faith.html">Faith</a><a href="testimonials.html">Testimonials</a><a aria-current="page" href="comic-relief.html">Comic Relief</a><a href="motivation.html">Motivation</a><a href="prayer-focus.html">Prayer Focus</a><a href="monthly-theme.html">Monthly Theme</a></div></details><a href="apps.html">Apps &amp; Games</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></nav><main class="interior-main" id="main"><header class="interior-hero editorial-hero" style="--page-art:url(assets/img/modern/comic.webp);"><div><span class="eyebrow">Joy for the journey</span><h1>Comic Relief</h1><p>Take a moment to smile.</p></div><svg aria-hidden="true" class="editorial-wave" preserveaspectratio="none" viewbox="0 0 1440 75"><path d="M0 25 Q300 -20 690 48 T1440 22 V75 H0Z" fill="var(--paper)"></path><path d="M0 25 Q300 -20 690 48 T1440 22" fill="none" stroke="#d6ad65" stroke-width="3"></path></svg></header><div class="page-header-banner secondary-banner" style="padding-top: 160px;">
 <p class="scripture-banner">"A cheerful heart is good medicine..." — Proverbs 17:22</p>
 </div><section id="comic-relief">
