@@ -1,0 +1,48 @@
+A CLOSER WALK MINISTRIES — WEB DEVELOPMENT SHOWCASE
+December 24, 2026
+
+New page: web-development.html
+Menu label: Web Development (between Apps & Games and About)
+Featured projects:
+  - ACW Digital, LLC
+  - DiscoverWithUS.org
+  - The Haven Collection demonstration storefront
+
+The new page uses the ministry's existing editorial hero, navy/gold colors,
+teal buttons, cream card layout and mobile menu styling. The hero uses ACW
+Digital's existing technology artwork. The three project images are actual
+screenshots of the published websites. All project links open the live
+destinations; The Haven Collection is clearly identified as a demo with no
+real purchases. A Request a Quote button goes to ACW Digital's contact page.
+
+INSTALL
+1. Make sure your ministry repository is current and any unpublished changes
+   are committed or otherwise backed up. This is a static website update.
+2. Extract this ZIP into the A Closer Walk MINISTRY WEBSITE project root,
+   where your existing index.html, apps.html, assets/ and css/ are located.
+   Do NOT extract into either ACW Digital or DiscoverWithUS.
+3. Allow the supplied HTML files and sitemap.xml to replace their versions.
+   The homepage uses the index.html you provided, which matched the published
+   site. The remaining 16 main-site HTML files are based on the published
+   pages, with only a new navigation link and new stylesheet reference added.
+   Existing content, app links, social links and the ministry Portfolio page
+   remain intact. If you have newer unpublished local edits to these files,
+   merge the two small changes instead of overwriting those edits.
+4. Open your local index.html, click Web Development, and test on desktop and
+   mobile. Check all three project buttons and the Request a Quote link.
+   You can also start a local static preview from your project folder:
+      python -m http.server 8000
+   Then open http://localhost:8000/web-development.html
+5. Review git status and git diff. Commit the HTML files, sitemap, stylesheet
+   and four new image assets, then push to the existing A Closer Walk GitHub
+   Pages repository. No PythonAnywhere deployment is required for the ministry
+   website, and no DNS/SSL changes are required.
+6. When GitHub Pages finishes deploying, check:
+      https://acloserwalk.org/web-development.html
+      https://acloserwalk.org/sitemap.xml
+
+The new page has a title, description, canonical URL, Open Graph/X sharing
+metadata and structured data. Its URL was added to the existing sitemap
+(total 31 entries). All five external destinations returned HTTP 200,
+and static checks confirmed the new menu item on all 18 main website pages.
+The integrated layout still needs your local visual check.

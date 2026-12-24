@@ -1,0 +1,160 @@
+/* Keep the additional primary navigation item comfortable on medium screens.
+   The existing mobile menu behavior is unchanged. */
+@media (min-width:801px) {
+  .acw .top #navlinks { flex-wrap:wrap; justify-content:flex-end; }
+  .acw .top .brand { flex-shrink:0; }
+  .acw .top #navlinks > a { white-space:nowrap; }
+}
+@media (min-width:801px) and (max-width:1100px) {
+  .acw .top { gap:12px; }
+  .acw .top #navlinks { gap:10px 15px; }
+}
+
+/* Web Development — same editorial hero and parchment cards as Apps & Games. */
+.page-development .interior-main .development-hero {
+  --page-art:url('../assets/img/development/hero.webp');
+}
+.page-development .development-hero .eyebrow,
+.page-development .dev-projects .eyebrow {
+  font-size:11px;
+  letter-spacing:.19em;
+  font-weight:800;
+  text-transform:uppercase;
+}
+.page-development .development-hero .lead {
+  margin-bottom:12px;
+  line-height:1.5;
+}
+.page-development .development-hero .intro {
+  max-width:600px;
+}
+.page-development .dev-projects {
+  width:min(92%,1080px);
+  margin:48px auto;
+  display:grid;
+  gap:34px;
+  padding:40px 0 !important;
+}
+.page-development .dev-projects .app-card {
+  display:grid;
+  grid-template-columns:minmax(0,46fr) minmax(0,54fr);
+  border-radius:14px;
+  overflow:hidden;
+  min-width:0;
+}
+.page-development .dev-projects .art-panel {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:22px;
+  min-width:0;
+  border-radius:12px;
+}
+.page-development .dev-projects .art-panel a {
+  display:block;
+  width:100%;
+  max-width:100%;
+}
+.page-development .dev-projects .art-panel img {
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  border-radius:9px;
+  border:1px solid #bda87a80;
+  box-shadow:0 10px 20px #142c3725;
+}
+.page-development .dev-projects .art-panel a:hover img {
+  box-shadow:0 12px 24px #142c3740;
+}
+.page-development .dev-projects .app-copy {
+  padding:36px clamp(24px,3vw,42px);
+  min-width:0;
+}
+.page-development .dev-projects .app-copy h2 {
+  font:400 clamp(28px,2.8vw,36px)/1.15 Georgia,serif;
+  margin:12px 0 5px;
+}
+.page-development .dev-projects .subtitle {
+  font-weight:700;
+  margin:0 0 20px;
+}
+.page-development .dev-projects p,
+.page-development .dev-projects li {
+  font-size:16px;
+  line-height:1.6;
+}
+.page-development .dev-projects ul {
+  padding-left:21px;
+  margin:12px 0 20px;
+}
+.page-development .dev-projects li { margin:5px 0; }
+.page-development .dev-projects .actions {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px 18px;
+}
+.page-development .dev-projects .button,
+.page-development .dev-cta .button {
+  display:inline-block;
+  padding:12px 18px;
+  border-radius:8px;
+  font-weight:700;
+  background:#1abc9c !important;
+  color:#091f2d !important;
+  text-decoration:none;
+}
+.page-development .dev-projects .button:hover,
+.page-development .dev-cta .button:hover {
+  background:#b9e6df !important;
+}
+.page-development .dev-projects .text-link {
+  font-size:14px;
+  font-weight:700;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.page-development .dev-projects .status {
+  font-weight:700;
+  margin-bottom:16px;
+}
+.page-development .dev-projects .demo-notice {
+  border-left:3px solid #b48b46;
+  padding:8px 12px;
+  background:#f5eedc;
+  font-size:14px;
+}
+.page-development .dev-cta {
+  max-width:1080px;
+  width:92%;
+  margin:0 auto 54px;
+  padding:36px clamp(22px,5vw,50px);
+  text-align:center;
+  border:1px solid #d6ad6580;
+  border-radius:14px;
+  background:#0b2935;
+  color:#d5eae4;
+}
+.page-development .dev-cta h2 {
+  font:400 clamp(28px,4vw,42px)/1.2 Georgia,serif;
+  color:#f2ce89;
+  margin:0 0 12px;
+}
+.page-development .dev-cta p {
+  max-width:660px;
+  margin:0 auto 20px;
+  line-height:1.6;
+  color:#d5eae4;
+}
+.page-development a:focus-visible {
+  outline:3px solid #b48b46;
+  outline-offset:4px;
+}
+@media (max-width:750px) {
+  .page-development .dev-projects { margin:28px auto; gap:24px; padding:24px 0 !important; }
+  .page-development .dev-projects .app-card { grid-template-columns:minmax(0,1fr); }
+  .page-development .dev-projects .art-panel { padding:20px; }
+  .page-development .dev-projects .app-copy { padding:24px; }
+  .page-development .development-hero .eyebrow { font-size:11px; letter-spacing:.13em; }
+}
