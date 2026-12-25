@@ -158,3 +158,55 @@
   .page-development .dev-projects .app-copy { padding:24px; }
   .page-development .development-hero .eyebrow { font-size:11px; letter-spacing:.13em; }
 }
+
+/* Phone-only hero: place the full artwork between the title and description.
+   Desktop keeps the original text-over-image editorial hero. */
+@media (max-width:760px) {
+  body.acw.interior.page-development .interior-main .development-hero {
+    background-image:none !important;
+    background-color:#0b2935 !important;
+    min-height:0 !important;
+    padding:24px 20px 43px !important;
+    justify-content:flex-start !important;
+  }
+  body.acw.interior.page-development .interior-main .development-hero .eyebrow {
+    font-size:11px !important;
+    line-height:1.5;
+    letter-spacing:.12em;
+    margin:0 0 8px;
+  }
+  body.acw.interior.page-development .interior-main .development-hero h1 {
+    font:400 clamp(30px,7.8vw,42px)/1.12 Georgia,serif !important;
+    margin:0 0 9px !important;
+  }
+  body.acw.interior.page-development .interior-main .development-hero .lead {
+    font-size:16px !important;
+    line-height:1.45;
+    font-weight:400;
+    margin:0 0 17px;
+  }
+  body.acw.interior.page-development .interior-main .development-hero::after {
+    content:"";
+    display:block;
+    order:1;
+    align-self:center;
+    flex:0 0 auto;
+    width:calc(100% + 40px);
+    aspect-ratio:1798 / 875;
+    background-image:var(--page-art);
+    background-size:contain;
+    background-position:center;
+    background-repeat:no-repeat;
+  }
+  body.acw.interior.page-development .interior-main .development-hero .intro {
+    order:2;
+    font-size:15.5px !important;
+    line-height:1.6;
+    font-weight:400 !important;
+    margin:16px 0 0;
+    max-width:100%;
+  }
+  body.acw.interior.page-development .development-hero .editorial-wave {
+    height:29px;
+  }
+}
