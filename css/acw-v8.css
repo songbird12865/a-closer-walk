@@ -278,7 +278,9 @@ body.acw.interior:is(.page-portfolio, .page-about, .page-contact) .interior-main
   border-bottom: 0 !important;
 }
 
-.coming-soon-box p {
+/* Keep the testimonial placeholder legible on its dark background. */
+.interior .interior-main :is(#testimonials, .page-section, .content-section) .story-card .coming-soon-box > p {
   color: #ffffff !important;
   font-weight: 700;
+  opacity: 1 !important;
 }
