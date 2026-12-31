@@ -1,0 +1,33 @@
+A CLOSER WALK MINISTRIES - THE JAMESTOWN MYSTERIES PUBLIC PAGES
+December 30, 2026
+
+This package replaces the earlier ACW Digital website package for the App
+Store marketing/privacy/support links. You do not need to install that
+earlier ACW Digital package.
+
+1. Extract into the A CLOSER WALK ministry website project (the GitHub
+   Pages source folder containing apps.html, support/index.html and sitemap.xml).
+2. In PowerShell at that project root run:
+      python tools/install-jamestown-ministry-pages.py
+3. Review the new Jamestown card in Apps & Games, the card in the shared
+   App Support page, and the three local game pages.
+4. Commit and push the website changes to GitHub. Wait for GitHub Pages to
+   finish deployment, then verify the public pages in a normal browser.
+   No PythonAnywhere or Flask changes are needed.
+
+APP STORE CONNECT - use these exact links after public verification:
+Marketing: https://acloserwalk.org/jamestown/
+Privacy:   https://acloserwalk.org/jamestown/privacy/
+Support:   https://acloserwalk.org/jamestown/support/
+
+The three real static HTML pages follow the directory structure used by
+your existing apps. The marketing page uses original Jamestown artwork;
+the support page displays and links mel@acloserwalk.org. The existing
+site pages are preserved and the sitemap is expanded. Original changed
+files are backed up in .acw-jamestown-ministry-backup (Git-ignored).
+
+Before App Store submission, review the privacy policy against the actual
+iOS build and verify that support email delivery and all links work.
+The marketing page does not invent an App Store listing link before launch.
+The update and static asset links were tested locally, but the new public
+pages have not yet been deployed to your domain.
