@@ -1,0 +1,36 @@
+A CLOSER WALK - THE JAMESTOWN MYSTERIES PAGE REDESIGN
+December 30, 2026
+
+The Jamestown public website now follows the same design family as
+Faith-Trails and the other A Closer Walk apps.
+
+INSTALL:
+1. Extract this ZIP into the root of the existing A-Closer-Walk ministry
+   website project, allowing the new jamestown/index.html,
+   jamestown/support/index.html, jamestown/privacy/index.html,
+   and jamestown/style.css files to replace the previous versions.
+   The ZIP includes the original Jamestown artwork used by the pages.
+2. Commit and push to GitHub Pages as usual.
+3. After deployment, refresh the pages in a browser.
+
+No Python installer is needed. This update does not touch your game
+project, other app website pages, Apps & Games listing, sitemap, or
+previous App Store URL settings.
+
+The URLs remain:
+https://acloserwalk.org/jamestown/
+https://acloserwalk.org/jamestown/support/
+https://acloserwalk.org/jamestown/privacy/
+
+The redesign follows the warm cream, gold and forest-green style of the
+live Faith-Trails pages. The marketing page uses real game artwork and
+screens, not a fabricated App Store icon. The support page has grouped
+expandable FAQ questions and direct email support; the privacy policy
+body from the previous release is retained in separate reading cards.
+
+Checks performed: HTML link and anchor validation, unique page IDs,
+all local game images decode, FAQ count, and privacy policy text
+preservation. The final design has not been rendered/tested on your live
+website; verify desktop and mobile after GitHub Pages deploys.
+The App Store button and price should be added only once the actual App
+Store listing and release details are available.
