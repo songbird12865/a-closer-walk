@@ -1,0 +1,25 @@
+THE JAMESTOWN MYSTERIES - WEBSITE ROUTING REPAIR
+
+Extract the entire ZIP into the existing A-Closer-Walk website project,
+not THE-JAMESTOWN-MYSTERIES or your Mac Xcode project. Preserve folders.
+In a PowerShell terminal opened in the website project folder, run:
+
+python tools/repair-jamestown-public-pages.py
+
+The tool restores the marketing page to jamestown/index.html. It
+preserves correctly identified privacy and support pages, fixes their
+files if necessary, installs missing artwork and stylesheet assets,
+and checks the Apps & Games Explore button. Existing changed files
+are backed up locally before replacement.
+
+Once SUCCESS appears, commit and push the website using your normal
+GitHub workflow. The repair-data directory and script can remain
+locally; only the repaired website files need to be committed.
+Wait for GitHub Pages deployment and test these addresses:
+
+https://acloserwalk.org/jamestown/
+https://acloserwalk.org/jamestown/support/
+https://acloserwalk.org/jamestown/privacy/
+
+Home and the Apps & Games Explore link should go to the marketing
+page. No Jamestown game or Xcode files are involved.
